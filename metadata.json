@@ -1,0 +1,6 @@
+{
+  "name": "TimeFence",
+  "description": "Open-source native Windows desktop application to monitor screen time, enforce application and website limits, and schedule access locally.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
