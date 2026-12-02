@@ -5,6 +5,9 @@ export interface ScreenshotAsset {
   title: string;
   sectionLabel: string;
   src: string;
+  webpSrc: string;
+  width: number;
+  height: number;
   alt: string;
   caption: string;
 }
@@ -39,6 +42,9 @@ export const SCREENSHOTS: ScreenshotAsset[] = [
     title: 'Dashboard',
     sectionLabel: 'Dashboard',
     src: '/assets/aistudio/5219962802292861343_5870eada.jpg',
+    webpSrc: '/assets/aistudio/5219962802292861343_5870eada.webp',
+    width: 1280,
+    height: 688,
     alt: 'TimeFence Dashboard showing application limit controls, application groups, and active rules.',
     caption: 'Application limits, groups, and active rules.',
   },
@@ -47,6 +53,9 @@ export const SCREENSHOTS: ScreenshotAsset[] = [
     title: 'Statistics',
     sectionLabel: 'Statistics',
     src: '/assets/aistudio/5219962802292861341_35534ab1.jpg',
+    webpSrc: '/assets/aistudio/5219962802292861341_35534ab1.webp',
+    width: 1280,
+    height: 688,
     alt: 'TimeFence Statistics view displaying hourly stacked bar chart, category share, and per-app and website usage.',
     caption: 'Hourly breakdown, category share, and program/website totals.',
   },
@@ -55,6 +64,9 @@ export const SCREENSHOTS: ScreenshotAsset[] = [
     title: 'Scheduler',
     sectionLabel: 'Scheduler',
     src: '/assets/aistudio/5219962802292861342_0c86f1a3.jpg',
+    webpSrc: '/assets/aistudio/5219962802292861342_0c86f1a3.webp',
+    width: 1280,
+    height: 688,
     alt: 'TimeFence Scheduler displaying a Monday through Sunday weekly calendar with color-coded blocking and time-limited rules.',
     caption: 'Weekly recurring and one-off schedule rules.',
   },
@@ -63,6 +75,9 @@ export const SCREENSHOTS: ScreenshotAsset[] = [
     title: 'Settings',
     sectionLabel: 'Settings',
     src: '/assets/aistudio/5219962802292861344_f9a401cb.jpg',
+    webpSrc: '/assets/aistudio/5219962802292861344_f9a401cb.webp',
+    width: 1280,
+    height: 688,
     alt: 'TimeFence Settings screen with watchdog protection, password protection, AFK detection, blocking delay, and backup export.',
     caption: 'Watchdog, password lock, AFK detection, blocking delay, and backups.',
   },

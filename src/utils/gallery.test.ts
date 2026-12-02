@@ -25,3 +25,12 @@ test('findScreenshotIndexById resolves all four product screenshots', () => {
   assert.equal(findScreenshotIndexById(SCREENSHOTS, 'scheduler'), 2);
   assert.equal(findScreenshotIndexById(SCREENSHOTS, 'settings'), 3);
 });
+
+test('all screenshots define WebP sources and explicit intrinsic dimensions', () => {
+  for (const s of SCREENSHOTS) {
+    assert.ok(s.webpSrc.endsWith('.webp'));
+    assert.ok(s.src.endsWith('.jpg'));
+    assert.equal(s.width, 1280);
+    assert.equal(s.height, 688);
+  }
+});

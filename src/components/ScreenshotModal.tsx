@@ -1,5 +1,4 @@
 import React, { useEffect } from 'react';
-import { motion } from 'motion/react';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import type { ScreenshotAsset } from '../data/timefence';
 
@@ -40,21 +39,15 @@ export const ScreenshotModal: React.FC<ScreenshotModalProps> = ({
   if (!screenshot) return null;
 
   return (
-    <motion.div
+    <div
       role="dialog"
       aria-modal="true"
       aria-labelledby="screenshot-modal-title"
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      transition={{ duration: 0.18 }}
-      className="fixed inset-0 z-50 bg-[#0B1120]/90 flex items-center justify-center p-4 sm:p-8"
+      className="animate-modal-backdrop fixed inset-0 z-50 bg-[#0B1120]/90 flex items-center justify-center p-4 sm:p-8"
       onClick={onClose}
     >
-      <motion.div
-        initial={{ opacity: 0, scale: 0.98, y: 8 }}
-        animate={{ opacity: 1, scale: 1, y: 0 }}
-        transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
-        className="w-full max-w-6xl bg-[#111827] border border-[#283548] rounded-lg overflow-hidden"
+      <div
+        className="animate-modal-panel w-full max-w-6xl bg-[#111827] border border-[#283548] rounded-lg overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="px-4 sm:px-6 py-3.5 border-b border-[#283548] flex items-center justify-between gap-4">
@@ -99,18 +92,24 @@ export const ScreenshotModal: React.FC<ScreenshotModalProps> = ({
         </div>
 
         <div className="bg-[#0B1120] p-2 sm:p-4">
-          <img
-            src={screenshot.src}
-            alt={screenshot.alt}
-            referrerPolicy="no-referrer"
-            className="w-full h-auto max-h-[75vh] object-contain mx-auto rounded"
-          />
+          <picture className="block">
+            <source srcSet={screenshot.webpSrc} type="image/webp" />
+            <img
+              src={screenshot.src}
+              alt={screenshot.alt}
+              width={screenshot.width}
+              height={screenshot.height}
+              decoding="async"
+              referrerPolicy="no-referrer"
+              className="w-full h-auto max-h-[75vh] object-contain mx-auto rounded"
+            />
+          </picture>
         </div>
 
         <div className="px-4 sm:px-6 py-3 border-t border-[#283548] text-xs sm:text-sm text-[#94A3B8]">
           {screenshot.caption}
         </div>
-      </motion.div>
-    </motion.div>
+      </div>
+    </div>
   );
 };

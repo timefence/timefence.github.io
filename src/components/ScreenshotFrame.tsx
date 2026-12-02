@@ -22,7 +22,7 @@ export const ScreenshotFrame: React.FC<ScreenshotFrameProps> = ({
       type="button"
       onClick={() => onInspect(screenshot)}
       aria-label={`Inspect ${screenshot.title} screenshot in full view`}
-      className={`group relative block w-full text-left bg-[#111827] border border-[#283548] hover:border-[#3B82F6]/60 hover:-translate-y-0.5 rounded-lg overflow-hidden shadow-[0_24px_64px_-16px_rgba(0,0,0,0.65)] transition-[border-color,transform] duration-200 cursor-zoom-in focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6] ${frameClassName}`}
+      className={`group relative block w-full text-left bg-[#111827] border border-[#283548] rounded-lg overflow-hidden shadow-[0_24px_64px_-16px_rgba(0,0,0,0.65)] cursor-zoom-in focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6] ${frameClassName}`}
     >
       {hasError ? (
         <div className="w-full aspect-[16/9] flex flex-col items-center justify-center gap-3 p-6 text-center bg-[#111827]">
@@ -30,19 +30,26 @@ export const ScreenshotFrame: React.FC<ScreenshotFrameProps> = ({
           <span className="text-sm font-medium text-[#F8FAFC]">{screenshot.title}</span>
         </div>
       ) : (
-        <img
-          src={screenshot.src}
-          alt={screenshot.alt}
-          referrerPolicy="no-referrer"
-          loading={priority ? 'eager' : 'lazy'}
-          onError={() => setHasError(true)}
-          className="w-full h-auto block"
-        />
+        <picture className="block w-full">
+          <source srcSet={screenshot.webpSrc} type="image/webp" />
+          <img
+            src={screenshot.src}
+            alt={screenshot.alt}
+            width={screenshot.width}
+            height={screenshot.height}
+            referrerPolicy="no-referrer"
+            loading="eager"
+            decoding={priority ? 'sync' : 'async'}
+            fetchPriority={priority ? 'high' : 'auto'}
+            onError={() => setHasError(true)}
+            className="w-full h-auto aspect-[1280/688] block bg-[#0B1120]"
+          />
+        </picture>
       )}
 
       <span
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-3 right-3 inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-medium text-[#F8FAFC] bg-[#0B1120]/90 border border-[#283548] rounded-md opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity"
+        className="pointer-events-none absolute bottom-3 right-3 inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-medium text-[#F8FAFC] bg-[#0B1120]/90 border border-[#283548] rounded-md opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-150"
       >
         <Maximize2 className="w-3.5 h-3.5 text-[#3B82F6]" />
         <span>Expand</span>
