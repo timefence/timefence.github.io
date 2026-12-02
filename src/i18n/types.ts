@@ -34,29 +34,19 @@ export interface SiteTranslations {
     secondaryCta: string;
   };
   features: {
-    pillars: readonly [
-      { title: string; detail: string },
-      { title: string; detail: string },
-      { title: string; detail: string },
-      { title: string; detail: string },
-    ];
+    pillars: readonly { title: string; detail: string }[];
     statsTitle: string;
     statsDescription: string;
-    statCategories: readonly [string, string, string, string, string];
+    statCategories: readonly string[];
     schedulerTitle: string;
     schedulerDescription: string;
     protectionTitle: string;
-    protectionItems: readonly [
-      { title: string; detail: string },
-      { title: string; detail: string },
-      { title: string; detail: string },
-      { title: string; detail: string },
-    ];
+    protectionItems: readonly { title: string; detail: string }[];
   };
   privacy: {
     title: string;
     subtitle: string;
-    items: readonly [string, string, string, string, string];
+    items: readonly string[];
   };
   download: {
     titlePrefix: string;

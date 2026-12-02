@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "TimeFence — Monitore. Agende. Controle.",
+    "description": "Assuma o controle do seu tempo de tela. Monitore aplicativos e sites, defina limites de uso e crie horários — tudo em um aplicativo nativo para Windows."
+  },
+  "nav": {
+    "primaryLabel": "Navegação principal",
+    "mobileLabel": "Navegação móvel",
+    "features": "Recursos",
+    "privacy": "Privacidade",
+    "download": "Baixar",
+    "github": "GitHub",
+    "downloadCta": "Baixar para Windows",
+    "openMenu": "Abrir menu de navegação",
+    "closeMenu": "Fechar menu de navegação",
+    "languageLabel": "Alterar idioma"
+  },
+  "hero": {
+    "badge": "Windows 10 & 11 (x64) · .NET 8 / WinUI 3 · MIT",
+    "line1": "Monitore.",
+    "line2": "Agende.",
+    "line3": "Controle.",
+    "subtitle": "Acompanhe aplicativos e sites, defina limites de uso e agende horários de acesso — tudo em um aplicativo nativo para Windows.",
+    "primaryCta": "Baixar para Windows",
+    "secondaryCta": "Ver no GitHub"
+  },
+  "features": {
+    "pillars": [
+      {
+        "title": "Limites de apps",
+        "detail": "Temporizadores diários por processo .exe"
+      },
+      {
+        "title": "Regras de sites",
+        "detail": "Rastreamento por domínio, sem extensão"
+      },
+      {
+        "title": "Grupos de apps",
+        "detail": "Limites compartilhados entre programas"
+      },
+      {
+        "title": "Ociosidade e alertas",
+        "detail": "Pausa por ausência e avisos antes do bloqueio"
+      }
+    ],
+    "statsTitle": "Estatísticas de uso",
+    "statsDescription": "Tempo de tela diário, semanal e mensal por hora, categoria, programa e site.",
+    "statCategories": [
+      "Trabalho e Dev",
+      "Navegadores",
+      "Social",
+      "Mídia",
+      "Jogos"
+    ],
+    "schedulerTitle": "Agendador semanal",
+    "schedulerDescription": "Regras semanais recorrentes e restrições pontuais com bloqueio total ou limite diário.",
+    "protectionTitle": "Proteção e backups",
+    "protectionItems": [
+      {
+        "title": "Monitor guardião",
+        "detail": "Reinicia o monitoramento se for encerrado"
+      },
+      {
+        "title": "Trava por senha",
+        "detail": "Protege configurações e regras"
+      },
+      {
+        "title": "Atraso de bloqueio",
+        "detail": "Contagem regressiva antes de fechar"
+      },
+      {
+        "title": "Exportar e importar",
+        "detail": "Backups portáteis de ajustes e histórico"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Somente local",
+    "subtitle": "O histórico de uso e as configurações ficam salvos no seu PC Windows.",
+    "items": [
+      "Sem contas",
+      "Sem nuvem",
+      "Sem telemetria",
+      "Dados no dispositivo",
+      "Sem assinatura"
+    ]
+  },
+  "download": {
+    "titlePrefix": "Baixar v",
+    "requirements": "Windows 10 (1809 / 17763+) e Windows 11, x64 · Independente (.NET 8 incluído)",
+    "allReleases": "Todas as versões",
+    "installer": {
+      "name": "Instalador do Windows",
+      "formatLabel": "Setup .exe",
+      "summary": "Instalação padrão com atalhos no Menu Iniciar.",
+      "cta": "Baixar instalador"
+    },
+    "portable": {
+      "name": "Versão portátil",
+      "formatLabel": "Portable .zip",
+      "summary": "Extraia e execute a partir de qualquer pasta.",
+      "cta": "Baixar portátil"
+    }
+  },
+  "footer": {
+    "mitLicense": "Licença MIT",
+    "navLabel": "Links do rodapé",
+    "github": "GitHub",
+    "releases": "Versões",
+    "bugReports": "Relatar bugs",
+    "licenseLink": "Licença MIT"
+  },
+  "gallery": {
+    "expand": "Ampliar",
+    "inspectAriaTemplate": "Ver captura de {title} em tela cheia",
+    "prevAria": "Captura anterior",
+    "nextAria": "Próxima captura",
+    "closeAria": "Fechar visualizador",
+    "screenshots": {
+      "dashboard": {
+        "title": "Painel",
+        "sectionLabel": "Painel",
+        "alt": "Painel do TimeFence exibindo limites de aplicativos, grupos de apps e regras ativas.",
+        "caption": "Limites de aplicativos, grupos e regras ativas."
+      },
+      "statistics": {
+        "title": "Estatísticas",
+        "sectionLabel": "Estatísticas",
+        "alt": "Tela de Estatísticas do TimeFence com gráfico por hora, participação por categoria e uso por app e site.",
+        "caption": "Detalhamento por hora, categorias e totais por programa/site."
+      },
+      "scheduler": {
+        "title": "Agendador",
+        "sectionLabel": "Agendador",
+        "alt": "Agendador do TimeFence exibindo calendário semanal de segunda a domingo com regras coloridas de bloqueio e limite.",
+        "caption": "Regras semanais recorrentes e agendamentos pontuais."
+      },
+      "settings": {
+        "title": "Configurações",
+        "sectionLabel": "Configurações",
+        "alt": "Tela de Configurações do TimeFence com guardião, proteção por senha, detecção AFK, atraso de bloqueio e backup.",
+        "caption": "Guardião, trava por senha, detecção AFK, atraso e backups."
+      }
+    }
+  }
+}

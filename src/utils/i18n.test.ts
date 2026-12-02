@@ -54,6 +54,10 @@ test('every language dictionary is complete with non-empty translations', () => 
   for (const lang of LANGUAGES) {
     const dict = TRANSLATIONS[lang.code];
     assert.ok(dict, `Missing translations for ${lang.code}`);
+    assert.equal(dict.features.pillars.length, 4);
+    assert.equal(dict.features.statCategories.length, 5);
+    assert.equal(dict.features.protectionItems.length, 4);
+    assert.equal(dict.privacy.items.length, 5);
     const issues = collectNonEmptyStrings(dict, lang.code);
     assert.deepEqual(issues, []);
   }

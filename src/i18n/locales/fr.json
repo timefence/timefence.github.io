@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "TimeFence — Surveillez. Planifiez. Maîtrisez.",
+    "description": "Reprenez le contrôle de votre temps d’écran. Suivez vos applications et sites web, fixez des limites et planifiez des créneaux dans une app Windows native."
+  },
+  "nav": {
+    "primaryLabel": "Navigation principale",
+    "mobileLabel": "Navigation mobile",
+    "features": "Fonctions",
+    "privacy": "Confidentialité",
+    "download": "Télécharger",
+    "github": "GitHub",
+    "downloadCta": "Télécharger pour Windows",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "languageLabel": "Changer de langue"
+  },
+  "hero": {
+    "badge": "Windows 10 & 11 (x64) · .NET 8 / WinUI 3 · MIT",
+    "line1": "Surveillez.",
+    "line2": "Planifiez.",
+    "line3": "Maîtrisez.",
+    "subtitle": "Suivez vos applications et sites web, fixez des limites d’utilisation et planifiez vos créneaux — le tout dans une application Windows native.",
+    "primaryCta": "Télécharger pour Windows",
+    "secondaryCta": "Voir sur GitHub"
+  },
+  "features": {
+    "pillars": [
+      {
+        "title": "Limites d’apps",
+        "detail": "Compteurs quotidiens par processus .exe"
+      },
+      {
+        "title": "Règles web",
+        "detail": "Suivi par domaine, sans extension"
+      },
+      {
+        "title": "Groupes d’apps",
+        "detail": "Temps partagé entre plusieurs logiciels"
+      },
+      {
+        "title": "Inactivité & alertes",
+        "detail": "Pause AFK et avertissements avant blocage"
+      }
+    ],
+    "statsTitle": "Statistiques d’utilisation",
+    "statsDescription": "Temps d’écran quotidien, hebdomadaire et mensuel par heure, catégorie, logiciel et site web.",
+    "statCategories": [
+      "Travail & Dev",
+      "Navigateurs",
+      "Réseaux",
+      "Médias",
+      "Jeux"
+    ],
+    "schedulerTitle": "Planificateur hebdomadaire",
+    "schedulerDescription": "Règles hebdomadaires récurrentes et restrictions ponctuelles avec blocage complet ou limite journalière.",
+    "protectionTitle": "Protection & sauvegardes",
+    "protectionItems": [
+      {
+        "title": "Service de veille",
+        "detail": "Relance le suivi s’il est interrompu"
+      },
+      {
+        "title": "Mot de passe",
+        "detail": "Protège les paramètres et les règles"
+      },
+      {
+        "title": "Délai de blocage",
+        "detail": "Compte à rebours avant fermeture"
+      },
+      {
+        "title": "Export & import",
+        "detail": "Sauvegarde portable des réglages et données"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "100 % local",
+    "subtitle": "L’historique d’utilisation et vos réglages restent sur votre PC Windows.",
+    "items": [
+      "Aucun compte requis",
+      "Aucune synchro cloud",
+      "Aucune télémétrie",
+      "Données sur l’appareil",
+      "Sans abonnement"
+    ]
+  },
+  "download": {
+    "titlePrefix": "Télécharger v",
+    "requirements": "Windows 10 (1809 / 17763+) & Windows 11, x64 · Autonome (.NET 8 inclus)",
+    "allReleases": "Toutes les versions",
+    "installer": {
+      "name": "Installateur Windows",
+      "formatLabel": "Setup .exe",
+      "summary": "Installation standard avec raccourcis dans le menu Démarrer.",
+      "cta": "Télécharger l’installateur"
+    },
+    "portable": {
+      "name": "Version portable",
+      "formatLabel": "Portable .zip",
+      "summary": "Extrayez et lancez depuis n’importe quel dossier.",
+      "cta": "Télécharger la portable"
+    }
+  },
+  "footer": {
+    "mitLicense": "Licence MIT",
+    "navLabel": "Liens de pied de page",
+    "github": "GitHub",
+    "releases": "Versions",
+    "bugReports": "Signaler un bug",
+    "licenseLink": "Licence MIT"
+  },
+  "gallery": {
+    "expand": "Agrandir",
+    "inspectAriaTemplate": "Afficher la capture {title} en plein écran",
+    "prevAria": "Capture précédente",
+    "nextAria": "Capture suivante",
+    "closeAria": "Fermer l’aperçu",
+    "screenshots": {
+      "dashboard": {
+        "title": "Tableau de bord",
+        "sectionLabel": "Tableau de bord",
+        "alt": "Tableau de bord TimeFence affichant les limites d’applications, groupes et règles actives.",
+        "caption": "Limites d’applications, groupes et règles actives."
+      },
+      "statistics": {
+        "title": "Statistiques",
+        "sectionLabel": "Statistiques",
+        "alt": "Vue Statistiques de TimeFence avec graphique horaire empilé, répartition par catégorie et détails par app et site.",
+        "caption": "Détail horaire, répartition par catégorie et totaux par logiciel/site."
+      },
+      "scheduler": {
+        "title": "Planificateur",
+        "sectionLabel": "Planificateur",
+        "alt": "Planificateur TimeFence montrant un calendrier hebdomadaire du lundi au dimanche avec règles codées par couleur.",
+        "caption": "Règles hebdomadaires récurrentes et créneaux ponctuels."
+      },
+      "settings": {
+        "title": "Paramètres",
+        "sectionLabel": "Paramètres",
+        "alt": "Écran Paramètres de TimeFence avec veille automatique, mot de passe, détection AFK, délai de blocage et sauvegarde.",
+        "caption": "Veille, mot de passe, détection AFK, délai de blocage et sauvegardes."
+      }
+    }
+  }
+}

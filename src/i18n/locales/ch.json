@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "TimeFence — 监控 · 规划 · 掌控",
+    "description": "掌控你的屏幕使用时间。监控应用与网站时长、设置每日限额并规划可用时段——一切尽在原生 Windows 应用。"
+  },
+  "nav": {
+    "primaryLabel": "主导航",
+    "mobileLabel": "移动端导航",
+    "features": "功能特性",
+    "privacy": "隐私保护",
+    "download": "下载",
+    "github": "GitHub",
+    "downloadCta": "下载 Windows 版",
+    "openMenu": "打开导航菜单",
+    "closeMenu": "关闭导航菜单",
+    "languageLabel": "切换语言"
+  },
+  "hero": {
+    "badge": "Windows 10 & 11 (x64) · .NET 8 / WinUI 3 · MIT 开源",
+    "line1": "监控。",
+    "line2": "规划。",
+    "line3": "掌控。",
+    "subtitle": "集中监控应用与网站使用情况，设定每日限额并灵活规划时段——一切尽在原生 Windows 应用。",
+    "primaryCta": "下载 Windows 版",
+    "secondaryCta": "在 GitHub 查看"
+  },
+  "features": {
+    "pillars": [
+      {
+        "title": "应用限额",
+        "detail": "按 .exe 进程设置每日计时"
+      },
+      {
+        "title": "网站规则",
+        "detail": "域名级时长追踪，无需扩展"
+      },
+      {
+        "title": "应用分组",
+        "detail": "多个程序共享同一限额"
+      },
+      {
+        "title": "空闲检测与提醒",
+        "detail": "离开自动暂停，锁定前提醒"
+      }
+    ],
+    "statsTitle": "使用统计",
+    "statsDescription": "按小时、分类、程序与网站查看每日、每周及每月的屏幕使用时长。",
+    "statCategories": [
+      "办公开发",
+      "浏览器",
+      "社交",
+      "影音媒体",
+      "游戏"
+    ],
+    "schedulerTitle": "每周日程",
+    "schedulerDescription": "支持每周循环规则与单次时段限制，可选择完全禁用或每日限额。",
+    "protectionTitle": "防护与备份",
+    "protectionItems": [
+      {
+        "title": "守护进程",
+        "detail": "监控意外中止时自动重启"
+      },
+      {
+        "title": "密码锁定",
+        "detail": "保护设置与规则不被修改"
+      },
+      {
+        "title": "拦截缓冲",
+        "detail": "关闭程序前显示倒计时提醒"
+      },
+      {
+        "title": "导入与导出",
+        "detail": "便携备份配置文件与历史记录"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "纯本地运行",
+    "subtitle": "使用记录与所有配置均保留在你的 Windows 电脑本地。",
+    "items": [
+      "无需注册账号",
+      "无云端同步",
+      "无任何遥测",
+      "数据完全本地保存",
+      "无订阅付费"
+    ]
+  },
+  "download": {
+    "titlePrefix": "下载 v",
+    "requirements": "Windows 10 (1809 / 17763+) 与 Windows 11，x64 · 独立运行（已内置 .NET 8）",
+    "allReleases": "全部版本",
+    "installer": {
+      "name": "Windows 安装版",
+      "formatLabel": "Setup .exe",
+      "summary": "标准安装程序，自动创建开始菜单快捷方式。",
+      "cta": "下载安装版"
+    },
+    "portable": {
+      "name": "绿色便携版",
+      "formatLabel": "Portable .zip",
+      "summary": "解压即可在任意文件夹中直接运行。",
+      "cta": "下载便携版"
+    }
+  },
+  "footer": {
+    "mitLicense": "MIT 许可证",
+    "navLabel": "页脚链接",
+    "github": "GitHub",
+    "releases": "发布版本",
+    "bugReports": "问题反馈",
+    "licenseLink": "MIT 许可证"
+  },
+  "gallery": {
+    "expand": "放大查看",
+    "inspectAriaTemplate": "全屏查看 {title} 截图",
+    "prevAria": "上一张截图",
+    "nextAria": "下一张截图",
+    "closeAria": "关闭截图查看器",
+    "screenshots": {
+      "dashboard": {
+        "title": "控制面板",
+        "sectionLabel": "控制面板",
+        "alt": "TimeFence 控制面板界面，展示应用限额控制、应用分组与当前生效规则。",
+        "caption": "应用限额、分组管理与当前生效规则。"
+      },
+      "statistics": {
+        "title": "使用统计",
+        "sectionLabel": "使用统计",
+        "alt": "TimeFence 使用统计界面，展示按小时堆叠柱状图、分类占比以及各应用和网站使用时长。",
+        "caption": "分时段统计、分类占比与程序/网站总时长。"
+      },
+      "scheduler": {
+        "title": "日程规划",
+        "sectionLabel": "日程规划",
+        "alt": "TimeFence 日程规划界面，展示周一至周日周历及分色标记的禁用与限时规则。",
+        "caption": "每周循环规则与单次时段限制。"
+      },
+      "settings": {
+        "title": "系统设置",
+        "sectionLabel": "系统设置",
+        "alt": "TimeFence 设置界面，包含守护进程、密码保护、离开检测、拦截延迟与备份导出功能。",
+        "caption": "守护进程、密码锁、离开检测、拦截缓冲与数据备份。"
+      }
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "TimeFence — Überwachen. Planen. Steuern.",
+    "description": "Volle Kontrolle über Ihre Bildschirmzeit. Überwachen Sie Programme und Websites, setzen Sie Zeitlimits und erstellen Sie Zeitpläne – alles in einer nativen Windows-App."
+  },
+  "nav": {
+    "primaryLabel": "Hauptnavigation",
+    "mobileLabel": "Mobile Navigation",
+    "features": "Funktionen",
+    "privacy": "Datenschutz",
+    "download": "Download",
+    "github": "GitHub",
+    "downloadCta": "Für Windows laden",
+    "openMenu": "Navigationsmenü öffnen",
+    "closeMenu": "Navigationsmenü schließen",
+    "languageLabel": "Sprache wechseln"
+  },
+  "hero": {
+    "badge": "Windows 10 & 11 (x64) · .NET 8 / WinUI 3 · MIT",
+    "line1": "Überwachen.",
+    "line2": "Planen.",
+    "line3": "Steuern.",
+    "subtitle": "Behalten Sie Programme und Websites im Blick, legen Sie Nutzungslimits fest und planen Sie Sperrzeiten — alles in einer nativen Windows-App.",
+    "primaryCta": "Für Windows laden",
+    "secondaryCta": "Auf GitHub ansehen"
+  },
+  "features": {
+    "pillars": [
+      {
+        "title": "App-Limits",
+        "detail": "Tageslimits pro .exe-Prozess"
+      },
+      {
+        "title": "Website-Regeln",
+        "detail": "Domain-Tracking ohne Erweiterung"
+      },
+      {
+        "title": "App-Gruppen",
+        "detail": "Gemeinsame Limits für mehrere Apps"
+      },
+      {
+        "title": "Inaktivität & Warnung",
+        "detail": "AFK-Pause und Vorwarnung vor Sperre"
+      }
+    ],
+    "statsTitle": "Nutzungsstatistik",
+    "statsDescription": "Tägliche, wöchentliche und monatliche Bildschirmzeit nach Uhrzeit, Kategorie, Programm und Website.",
+    "statCategories": [
+      "Arbeit & Dev",
+      "Browser",
+      "Soziales",
+      "Medien",
+      "Spiele"
+    ],
+    "schedulerTitle": "Wochenplaner",
+    "schedulerDescription": "Wiederkehrende Wochenregeln und einmalige Beschränkungen mit Vollsperre oder Tageslimit.",
+    "protectionTitle": "Schutz & Backups",
+    "protectionItems": [
+      {
+        "title": "Watchdog",
+        "detail": "Startet Überwachung nach Stopp neu"
+      },
+      {
+        "title": "Passwortschutz",
+        "detail": "Sichert Einstellungen und Regeln"
+      },
+      {
+        "title": "Sperrverzögerung",
+        "detail": "Countdown-Vorlauf vor dem Schließen"
+      },
+      {
+        "title": "Export & Import",
+        "detail": "Portable Sicherung von Konfig & Verlauf"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Rein lokal",
+    "subtitle": "Nutzungsverlauf und Einstellungen bleiben auf Ihrem Windows-PC.",
+    "items": [
+      "Kein Benutzerkonto",
+      "Keine Cloud-Sync",
+      "Keine Telemetrie",
+      "Daten bleiben lokal",
+      "Kein Abo"
+    ]
+  },
+  "download": {
+    "titlePrefix": "Download v",
+    "requirements": "Windows 10 (1809 / 17763+) & Windows 11, x64 · Eigenständig (.NET 8 enthalten)",
+    "allReleases": "Alle Versionen",
+    "installer": {
+      "name": "Windows-Installer",
+      "formatLabel": "Setup .exe",
+      "summary": "Standard-Setup mit Startmenü-Verknüpfungen.",
+      "cta": "Installer laden"
+    },
+    "portable": {
+      "name": "Portable Version",
+      "formatLabel": "Portable .zip",
+      "summary": "Entpacken und aus jedem Ordner direkt starten.",
+      "cta": "Portable laden"
+    }
+  },
+  "footer": {
+    "mitLicense": "MIT-Lizenz",
+    "navLabel": "Fußzeilenlinks",
+    "github": "GitHub",
+    "releases": "Releases",
+    "bugReports": "Fehler melden",
+    "licenseLink": "MIT-Lizenz"
+  },
+  "gallery": {
+    "expand": "Vergrößern",
+    "inspectAriaTemplate": "Screenshot „{title}“ in voller Größe ansehen",
+    "prevAria": "Vorheriger Screenshot",
+    "nextAria": "Nächster Screenshot",
+    "closeAria": "Screenshot-Ansicht schließen",
+    "screenshots": {
+      "dashboard": {
+        "title": "Dashboard",
+        "sectionLabel": "Dashboard",
+        "alt": "TimeFence-Dashboard mit App-Limits, Anwendungsgruppen und aktiven Regeln.",
+        "caption": "Anwendungslimits, Gruppen und aktive Regeln."
+      },
+      "statistics": {
+        "title": "Statistik",
+        "sectionLabel": "Statistik",
+        "alt": "TimeFence-Statistikansicht mit gestapeltem Stundendiagramm, Kategorieanteilen sowie App- und Websitenutzung.",
+        "caption": "Stundenübersicht, Kategorieanteile und Programm-/Website-Summen."
+      },
+      "scheduler": {
+        "title": "Zeitplaner",
+        "sectionLabel": "Zeitplaner",
+        "alt": "TimeFence-Zeitplaner mit Wochenkalender von Montag bis Sonntag und farblich markierten Sperr- und Zeitregeln.",
+        "caption": "Wöchentlich wiederkehrende und einmalige Zeitregeln."
+      },
+      "settings": {
+        "title": "Einstellungen",
+        "sectionLabel": "Einstellungen",
+        "alt": "TimeFence-Einstellungsseite mit Watchdog-Schutz, Passwortsperre, AFK-Erkennung, Sperrverzögerung und Backup-Export.",
+        "caption": "Watchdog, Passwortschutz, AFK-Erkennung, Sperrverzögerung und Backups."
+      }
+    }
+  }
+}
