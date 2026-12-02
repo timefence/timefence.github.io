@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import type { ScreenshotAsset } from '../data/timefence';
+import { useTranslation } from '../i18n/LanguageContext';
 
 interface ScreenshotModalProps {
   screenshot: ScreenshotAsset | null;
@@ -19,6 +20,8 @@ export const ScreenshotModal: React.FC<ScreenshotModalProps> = ({
   onPrev,
   onNext,
 }) => {
+  const { t } = useTranslation();
+
   useEffect(() => {
     if (!screenshot) return;
 
@@ -38,6 +41,8 @@ export const ScreenshotModal: React.FC<ScreenshotModalProps> = ({
 
   if (!screenshot) return null;
 
+  const localized = t.gallery.screenshots[screenshot.id];
+
   return (
     <div
       role="dialog"
@@ -56,10 +61,10 @@ export const ScreenshotModal: React.FC<ScreenshotModalProps> = ({
               id="screenshot-modal-title"
               className="text-sm sm:text-base font-semibold text-[#F8FAFC] truncate"
             >
-              {screenshot.title}
+              {localized.title}
             </h2>
             <p className="text-xs text-[#94A3B8] font-mono tabular-nums">
-              {currentIndex + 1} / {totalCount} · {screenshot.sectionLabel}
+              {currentIndex + 1} / {totalCount} · {localized.sectionLabel}
             </p>
           </div>
 
@@ -67,7 +72,7 @@ export const ScreenshotModal: React.FC<ScreenshotModalProps> = ({
             <button
               type="button"
               onClick={onPrev}
-              aria-label="Previous screenshot"
+              aria-label={t.gallery.prevAria}
               className="inline-flex items-center justify-center w-9 h-9 bg-[#1E293B] hover:bg-[#283548] text-[#F8FAFC] border border-[#283548] rounded-md transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6]"
             >
               <ChevronLeft className="w-4 h-4" aria-hidden="true" />
@@ -75,7 +80,7 @@ export const ScreenshotModal: React.FC<ScreenshotModalProps> = ({
             <button
               type="button"
               onClick={onNext}
-              aria-label="Next screenshot"
+              aria-label={t.gallery.nextAria}
               className="inline-flex items-center justify-center w-9 h-9 bg-[#1E293B] hover:bg-[#283548] text-[#F8FAFC] border border-[#283548] rounded-md transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6]"
             >
               <ChevronRight className="w-4 h-4" aria-hidden="true" />
@@ -83,7 +88,7 @@ export const ScreenshotModal: React.FC<ScreenshotModalProps> = ({
             <button
               type="button"
               onClick={onClose}
-              aria-label="Close screenshot viewer"
+              aria-label={t.gallery.closeAria}
               className="inline-flex items-center justify-center w-9 h-9 bg-[#1E293B] hover:bg-[#283548] text-[#F8FAFC] border border-[#283548] rounded-md transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6]"
             >
               <X className="w-4 h-4" aria-hidden="true" />
@@ -96,7 +101,7 @@ export const ScreenshotModal: React.FC<ScreenshotModalProps> = ({
             <source srcSet={screenshot.webpSrc} type="image/webp" />
             <img
               src={screenshot.src}
-              alt={screenshot.alt}
+              alt={localized.alt}
               width={screenshot.width}
               height={screenshot.height}
               decoding="async"
@@ -107,7 +112,7 @@ export const ScreenshotModal: React.FC<ScreenshotModalProps> = ({
         </div>
 
         <div className="px-4 sm:px-6 py-3 border-t border-[#283548] text-xs sm:text-sm text-[#94A3B8]">
-          {screenshot.caption}
+          {localized.caption}
         </div>
       </div>
     </div>

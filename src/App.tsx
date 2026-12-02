@@ -7,6 +7,7 @@ import { Navbar } from './components/Navbar';
 import { PrivacySection } from './components/PrivacySection';
 import { ScreenshotModal } from './components/ScreenshotModal';
 import { SCREENSHOTS, type ScreenshotAsset } from './data/timefence';
+import { LanguageProvider } from './i18n/LanguageContext';
 import {
   findScreenshotIndexById,
   getNextScreenshotIndex,
@@ -41,23 +42,25 @@ export default function App() {
     activeIndex !== null ? SCREENSHOTS[activeIndex] ?? null : null;
 
   return (
-    <div className="min-h-screen bg-[#0B1120] text-[#F8FAFC] flex flex-col">
-      <Navbar />
-      <main className="flex-1">
-        <HeroSection onInspectScreenshot={handleInspectScreenshot} />
-        <FeaturesSection onInspectScreenshot={handleInspectScreenshot} />
-        <PrivacySection />
-        <DownloadSection />
-      </main>
-      <Footer />
-      <ScreenshotModal
-        screenshot={activeScreenshot}
-        currentIndex={activeIndex ?? 0}
-        totalCount={SCREENSHOTS.length}
-        onClose={handleCloseModal}
-        onPrev={handlePrevModal}
-        onNext={handleNextModal}
-      />
-    </div>
+    <LanguageProvider>
+      <div className="min-h-screen bg-[#0B1120] text-[#F8FAFC] flex flex-col">
+        <Navbar />
+        <main className="flex-1">
+          <HeroSection onInspectScreenshot={handleInspectScreenshot} />
+          <FeaturesSection onInspectScreenshot={handleInspectScreenshot} />
+          <PrivacySection />
+          <DownloadSection />
+        </main>
+        <Footer />
+        <ScreenshotModal
+          screenshot={activeScreenshot}
+          currentIndex={activeIndex ?? 0}
+          totalCount={SCREENSHOTS.length}
+          onClose={handleCloseModal}
+          onPrev={handlePrevModal}
+          onNext={handleNextModal}
+        />
+      </div>
+    </LanguageProvider>
   );
 }

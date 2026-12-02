@@ -1,8 +1,11 @@
 import React from 'react';
 import { PROJECT_LINKS } from '../data/timefence';
+import { useTranslation } from '../i18n/LanguageContext';
 import { TimeFenceLogo } from './TimeFenceLogo';
 
 export const Footer: React.FC = () => {
+  const { t } = useTranslation();
+
   return (
     <footer className="bg-[#0B1120]">
       <div className="max-w-[1320px] mx-auto px-5 sm:px-8 py-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -14,11 +17,11 @@ export const Footer: React.FC = () => {
             <TimeFenceLogo className="w-5 h-5 shrink-0" />
             <span>TimeFence</span>
           </a>
-          <span className="text-xs text-[#94A3B8]">MIT License</span>
+          <span className="text-xs text-[#94A3B8]">{t.footer.mitLicense}</span>
         </div>
 
         <nav
-          aria-label="Footer links"
+          aria-label={t.footer.navLabel}
           className="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-medium text-[#94A3B8]"
         >
           <a
@@ -27,7 +30,7 @@ export const Footer: React.FC = () => {
             rel="noopener noreferrer"
             className="hover:text-[#F8FAFC] transition-colors whitespace-nowrap"
           >
-            GitHub
+            {t.footer.github}
           </a>
           <a
             href={PROJECT_LINKS.releases}
@@ -35,7 +38,7 @@ export const Footer: React.FC = () => {
             rel="noopener noreferrer"
             className="hover:text-[#F8FAFC] transition-colors whitespace-nowrap"
           >
-            Releases
+            {t.footer.releases}
           </a>
           <a
             href={PROJECT_LINKS.issues}
@@ -43,7 +46,7 @@ export const Footer: React.FC = () => {
             rel="noopener noreferrer"
             className="hover:text-[#F8FAFC] transition-colors whitespace-nowrap"
           >
-            Bug Reports
+            {t.footer.bugReports}
           </a>
           <a
             href={PROJECT_LINKS.license}
@@ -51,7 +54,7 @@ export const Footer: React.FC = () => {
             rel="noopener noreferrer"
             className="hover:text-[#F8FAFC] transition-colors whitespace-nowrap"
           >
-            MIT License
+            {t.footer.licenseLink}
           </a>
         </nav>
       </div>
