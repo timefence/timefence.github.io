@@ -30,7 +30,7 @@ export const PROJECT_LINKS = {
 } as const;
 
 export const SYSTEM_REQUIREMENTS = {
-  version: '1.0.0',
+  version: '1.0.1',
   os: 'Windows 10 (1809 / 17763+) & Windows 11',
   architecture: 'x64',
   runtime: 'Self-contained (.NET 8 included)',
@@ -141,9 +141,9 @@ export const DISTRIBUTIONS: ReleaseDistribution[] = [
   {
     id: 'installer',
     name: 'Windows Installer',
-    filename: 'TimeFence-Setup-1.0.0-win-x64.exe',
+    filename: 'TimeFence-Setup-1.0.1-win-x64.exe',
     downloadUrl:
-      'https://github.com/kuronekozero/TimeFence/releases/download/v1.0.0/TimeFence-Setup-1.0.0-win-x64.exe',
+      'https://github.com/kuronekozero/TimeFence/releases/download/v1.0.1/TimeFence-Setup-1.0.1-win-x64.exe',
     formatLabel: 'Setup .exe',
     recommended: true,
     summary: 'Standard setup with Start Menu shortcuts.',
@@ -151,9 +151,9 @@ export const DISTRIBUTIONS: ReleaseDistribution[] = [
   {
     id: 'portable',
     name: 'Portable Version',
-    filename: 'TimeFence-1.0.0-win-x64-portable.zip',
+    filename: 'TimeFence-1.0.1-win-x64-portable.zip',
     downloadUrl:
-      'https://github.com/kuronekozero/TimeFence/releases/download/v1.0.0/TimeFence-1.0.0-win-x64-portable.zip',
+      'https://github.com/kuronekozero/TimeFence/releases/download/v1.0.1/TimeFence-1.0.1-win-x64-portable.zip',
     formatLabel: 'Portable .zip',
     recommended: false,
     summary: 'Extract and run from any folder.',

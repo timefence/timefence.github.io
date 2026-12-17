@@ -1,4 +1,16 @@
 {
+  "languageNames": {
+    "en": "Anglais",
+    "ch": "Chinois simplifié",
+    "zh-TW": "Chinois traditionnel (Taïwan)",
+    "zh-HK": "Chinois traditionnel (Hong Kong)",
+    "es": "Espagnol",
+    "fr": "Français",
+    "ge": "Allemand",
+    "jp": "Japonais",
+    "pt": "Portugais",
+    "ru": "Russe"
+  },
   "meta": {
     "title": "TimeFence — Surveillez. Planifiez. Maîtrisez.",
     "description": "Reprenez le contrôle de votre temps d’écran. Suivez vos applications et sites web, fixez des limites et planifiez des créneaux dans une app Windows native."

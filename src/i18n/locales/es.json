@@ -1,4 +1,16 @@
 {
+  "languageNames": {
+    "en": "Inglés",
+    "ch": "Chino simplificado",
+    "zh-TW": "Chino tradicional (Taiwán)",
+    "zh-HK": "Chino tradicional (Hong Kong)",
+    "es": "Español",
+    "fr": "Francés",
+    "ge": "Alemán",
+    "jp": "Japonés",
+    "pt": "Portugués",
+    "ru": "Ruso"
+  },
   "meta": {
     "title": "TimeFence — Supervisa. Programa. Controla.",
     "description": "Toma el control de tu tiempo frente a la pantalla. Supervisa aplicaciones y sitios web, fija límites de uso y programa horarios desde una app nativa para Windows."

@@ -1,4 +1,16 @@
 {
+  "languageNames": {
+    "en": "English",
+    "ch": "Chinese (Simplified)",
+    "zh-TW": "Chinese (Traditional, Taiwan)",
+    "zh-HK": "Chinese (Traditional, Hong Kong)",
+    "es": "Spanish",
+    "fr": "French",
+    "ge": "German",
+    "jp": "Japanese",
+    "pt": "Portuguese",
+    "ru": "Russian"
+  },
   "meta": {
     "title": "TimeFence — Monitor. Schedule. Control.",
     "description": "Take control of your screen time. Monitor applications and websites, establish usage limits, and create schedules — all from one native Windows application."

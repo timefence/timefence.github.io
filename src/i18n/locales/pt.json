@@ -1,4 +1,16 @@
 {
+  "languageNames": {
+    "en": "Inglês",
+    "ch": "Chinês simplificado",
+    "zh-TW": "Chinês tradicional (Taiwan)",
+    "zh-HK": "Chinês tradicional (Hong Kong)",
+    "es": "Espanhol",
+    "fr": "Francês",
+    "ge": "Alemão",
+    "jp": "Japonês",
+    "pt": "Português",
+    "ru": "Russo"
+  },
   "meta": {
     "title": "TimeFence — Monitore. Agende. Controle.",
     "description": "Assuma o controle do seu tempo de tela. Monitore aplicativos e sites, defina limites de uso e crie horários — tudo em um aplicativo nativo para Windows."

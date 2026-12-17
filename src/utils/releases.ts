@@ -1,4 +1,8 @@
-import { DISTRIBUTIONS, type ReleaseDistribution } from '../data/timefence';
+import {
+  DISTRIBUTIONS,
+  SYSTEM_REQUIREMENTS,
+  type ReleaseDistribution,
+} from '../data/timefence';
 
 export function getDistributionById(id: ReleaseDistribution['id']): ReleaseDistribution {
   const found = DISTRIBUTIONS.find((d) => d.id === id);
@@ -6,5 +10,7 @@ export function getDistributionById(id: ReleaseDistribution['id']): ReleaseDistr
 }
 
 export function isOfficialReleaseUrl(url: string): boolean {
-  return url.startsWith('https://github.com/kuronekozero/TimeFence/releases/download/v1.0.0/');
+  return url.startsWith(
+    `https://github.com/kuronekozero/TimeFence/releases/download/v${SYSTEM_REQUIREMENTS.version}/`
+  );
 }

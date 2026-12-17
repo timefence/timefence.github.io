@@ -1,4 +1,5 @@
 import type { ScreenshotId } from '../data/timefence';
+import type { LanguageCode } from '../utils/i18n';
 
 export interface LocalizedScreenshotText {
   title: string;
@@ -8,6 +9,7 @@ export interface LocalizedScreenshotText {
 }
 
 export interface SiteTranslations {
+  languageNames: Record<LanguageCode, string>;
   meta: {
     title: string;
     description: string;

@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "title": "TimeFence — 了解使用習慣。妥善安排時間。時間由你掌控。",
+    "description": "掌握自己的屏幕使用時間。記錄應用程式及網站的使用時間、設定使用時間上限及排程，一款 Windows 原生應用程式即可完成。"
+  },
+  "nav": {
+    "primaryLabel": "主導覽",
+    "mobileLabel": "流動版導覽",
+    "features": "功能",
+    "privacy": "私隱保障",
+    "download": "下載",
+    "github": "GitHub",
+    "downloadCta": "下載 Windows 版",
+    "openMenu": "開啟導覽選單",
+    "closeMenu": "關閉導覽選單",
+    "languageLabel": "切換語言"
+  },
+  "hero": {
+    "badge": "Windows 10 & 11 (x64) · .NET 8 / WinUI 3 · MIT",
+    "line1": "了解使用習慣。",
+    "line2": "妥善安排時間。",
+    "line3": "時間由你掌控。",
+    "subtitle": "記錄應用程式及網站的使用時間、設定使用時間上限，並安排可使用的時段。這些功能都整合在一款 Windows 原生應用程式中。",
+    "primaryCta": "下載 Windows 版",
+    "secondaryCta": "在 GitHub 上查看"
+  },
+  "features": {
+    "pillars": [
+      {
+        "title": "應用程式使用時間限制",
+        "detail": "按 .exe 處理程序設定每日使用時間限制"
+      },
+      {
+        "title": "網站規則",
+        "detail": "無須瀏覽器擴充功能，按網域名稱記錄使用時間"
+      },
+      {
+        "title": "應用程式群組",
+        "detail": "多個應用程式共用使用時間上限"
+      },
+      {
+        "title": "閒置偵測及通知",
+        "detail": "閒置時暫停計時，限制使用前發出警告"
+      }
+    ],
+    "statsTitle": "使用時間統計",
+    "statsDescription": "按小時、類別、應用程式及網站查看每日、每週及每月的屏幕使用時間。",
+    "statCategories": [
+      "工作及開發",
+      "瀏覽器",
+      "社交",
+      "媒體",
+      "遊戲"
+    ],
+    "schedulerTitle": "每週排程",
+    "schedulerDescription": "支援每週重複規則及單次限制，可選擇完全禁止使用或設定每日使用時間上限。",
+    "protectionTitle": "保護及備份",
+    "protectionItems": [
+      {
+        "title": "防止規避限制（Watchdog）",
+        "detail": "監控停止後自動重新啟動"
+      },
+      {
+        "title": "密碼保護",
+        "detail": "防止未經授權更改設定及規則"
+      },
+      {
+        "title": "限制緩衝時間",
+        "detail": "在關閉視窗前顯示倒數計時"
+      },
+      {
+        "title": "匯出及匯入",
+        "detail": "備份設定及使用記錄，方便轉移"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "完全在本機運行",
+    "subtitle": "使用記錄及設定均儲存在你的 Windows 電腦內。",
+    "items": [
+      "無須註冊帳戶",
+      "無雲端同步",
+      "不收集遙測數據",
+      "數據儲存在本機",
+      "無須訂閱"
+    ]
+  },
+  "download": {
+    "titlePrefix": "下載 v",
+    "requirements": "Windows 10 (1809 / 17763+) 及 Windows 11，x64 · 可獨立運行（內置 .NET 8）",
+    "allReleases": "所有發佈版本",
+    "installer": {
+      "name": "Windows 安裝版",
+      "formatLabel": "Setup .exe",
+      "summary": "標準安裝程式，可在開始功能表中建立捷徑。",
+      "cta": "下載安裝版"
+    },
+    "portable": {
+      "name": "可攜式版本",
+      "formatLabel": "Portable .zip",
+      "summary": "解壓縮後即可從任意資料夾直接運行。",
+      "cta": "下載可攜式版本"
+    }
+  },
+  "footer": {
+    "mitLicense": "MIT 許可證",
+    "navLabel": "頁尾連結",
+    "github": "GitHub",
+    "releases": "發佈版本",
+    "bugReports": "報告錯誤",
+    "licenseLink": "MIT 許可證"
+  },
+  "gallery": {
+    "expand": "放大查看",
+    "inspectAriaTemplate": "放大查看「{title}」的屏幕截圖",
+    "prevAria": "上一張屏幕截圖",
+    "nextAria": "下一張屏幕截圖",
+    "closeAria": "關閉屏幕截圖檢視器",
+    "screenshots": {
+      "dashboard": {
+        "title": "儀表板",
+        "sectionLabel": "儀表板",
+        "alt": "TimeFence 儀表板，顯示應用程式使用時間限制設定、應用程式群組及目前生效的規則。",
+        "caption": "應用程式使用時間限制、應用程式群組及目前生效的規則。"
+      },
+      "statistics": {
+        "title": "使用時間統計",
+        "sectionLabel": "使用時間統計",
+        "alt": "TimeFence 使用時間統計畫面，顯示每小時的堆疊柱狀圖、類別佔比，以及各應用程式及網站的使用時間。",
+        "caption": "每小時使用時間明細、類別佔比，以及各應用程式及網站的總使用時間。"
+      },
+      "scheduler": {
+        "title": "排程",
+        "sectionLabel": "排程",
+        "alt": "TimeFence 排程畫面，在週一至週日的週曆中以不同顏色顯示禁止使用及使用時間限制規則。",
+        "caption": "每週重複及單次執行的排程規則。"
+      },
+      "settings": {
+        "title": "設定",
+        "sectionLabel": "設定",
+        "alt": "TimeFence 設定畫面，包含防止規避限制（Watchdog）、密碼保護、閒置偵測、限制緩衝時間及備份匯出功能。",
+        "caption": "防止規避限制（Watchdog）、密碼保護、閒置偵測、限制緩衝時間及數據備份。"
+      }
+    }
+  }
+}

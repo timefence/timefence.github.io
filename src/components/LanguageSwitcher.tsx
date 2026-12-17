@@ -48,7 +48,7 @@ export const LanguageSwitcher: React.FC = () => {
         onClick={() => setOpen((prev) => !prev)}
         aria-haspopup="listbox"
         aria-expanded={open}
-        aria-label={`${t.nav.languageLabel}: ${current.nativeName}`}
+        aria-label={`${t.nav.languageLabel}: ${t.languageNames[language]}`}
         className="inline-flex items-center gap-1.5 h-9 px-2.5 sm:px-3 text-xs sm:text-sm font-medium text-[#E2E8F0] bg-[#111827] hover:bg-[#1E293B] border border-[#283548] rounded-lg transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6]"
       >
         <Globe className="w-4 h-4 text-[#94A3B8] shrink-0" aria-hidden="true" />
@@ -65,10 +65,13 @@ export const LanguageSwitcher: React.FC = () => {
         <ul
           role="listbox"
           aria-label={t.nav.languageLabel}
-          className="absolute right-0 mt-2 w-48 py-1.5 bg-[#111827] border border-[#283548] rounded-lg shadow-[0_20px_48px_-12px_rgba(0,0,0,0.75)] z-50"
+          className="absolute right-0 mt-2 w-72 max-w-[calc(100vw-2rem)] max-h-[75vh] overflow-y-auto py-1.5 bg-[#111827] border border-[#283548] rounded-lg shadow-[0_20px_48px_-12px_rgba(0,0,0,0.75)] z-50"
         >
           {LANGUAGES.map((option) => {
             const selected = option.code === language;
+            const localizedName = t.languageNames[option.code];
+            const showLocalizedName =
+              localizedName && localizedName !== option.nativeName;
             return (
               <li key={option.code} role="option" aria-selected={selected}>
                 <button
@@ -81,10 +84,17 @@ export const LanguageSwitcher: React.FC = () => {
                   }`}
                 >
                   <span className="flex items-center gap-2.5 min-w-0">
-                    <span className="text-[11px] font-mono uppercase text-[#94A3B8] w-7 shrink-0">
+                    <span className="text-[11px] font-mono uppercase text-[#94A3B8] w-12 shrink-0">
                       {option.code}
                     </span>
-                    <span className="truncate">{option.nativeName}</span>
+                    <span className="flex flex-col min-w-0">
+                      <span className="truncate">{option.nativeName}</span>
+                      {showLocalizedName && (
+                        <span className="text-xs font-normal text-[#94A3B8] truncate">
+                          {localizedName}
+                        </span>
+                      )}
+                    </span>
                   </span>
                   {selected && (
                     <Check

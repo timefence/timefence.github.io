@@ -1,4 +1,16 @@
 {
+  "languageNames": {
+    "en": "Englisch",
+    "ch": "Chinesisch (vereinfacht)",
+    "zh-TW": "Chinesisch (traditionell, Taiwan)",
+    "zh-HK": "Chinesisch (traditionell, Hongkong)",
+    "es": "Spanisch",
+    "fr": "Französisch",
+    "ge": "Deutsch",
+    "jp": "Japanisch",
+    "pt": "Portugiesisch",
+    "ru": "Russisch"
+  },
   "meta": {
     "title": "TimeFence — Überwachen. Planen. Steuern.",
     "description": "Volle Kontrolle über Ihre Bildschirmzeit. Überwachen Sie Programme und Websites, setzen Sie Zeitlimits und erstellen Sie Zeitpläne – alles in einer nativen Windows-App."

@@ -6,6 +6,8 @@ import ge from './locales/ge.json';
 import jp from './locales/jp.json';
 import pt from './locales/pt.json';
 import ru from './locales/ru.json';
+import zhHK from './locales/zh-HK.json';
+import zhTW from './locales/zh-TW.json';
 import type { LanguageCode } from '../utils/i18n';
 import type { SiteTranslations } from './types';
 
@@ -18,4 +20,6 @@ export const TRANSLATIONS: Record<LanguageCode, SiteTranslations> = {
   jp,
   pt,
   ru,
+  'zh-HK': zhHK,
+  'zh-TW': zhTW,
 };
